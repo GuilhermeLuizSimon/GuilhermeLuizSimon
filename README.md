@@ -10,4 +10,4 @@ Contribuí para o back-end e o banco de dados. Também participei da criação d
 
 **Por que uma ONG recebia um erro de CPF?** O formulário da organização não pedia esse dado, mas o servidor aplicava a mesma verificação aos dois perfis. Ajustei a condição em PHP para verificar o CPF apenas no cadastro de voluntários.
 
-[Ver o estudo de caso e os dois testes de cadastro](./AJUNDEAI.md)
+[Explorar o Ajundeaí no GitHub](https://github.com/GuilhermeLuizSimon/Ajundeai) · [Ver o estudo de caso e os dois testes de cadastro](./AJUNDEAI.md)
